@@ -1,0 +1,10 @@
+{
+  "name": "日本語 — Nihongo vocabulaire N5-N3",
+  "short_name": "日本語",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4efe5",
+  "theme_color": "#f4efe5",
+  "description": "Application gratuite de vocabulaire japonais N5 à N3."
+}
